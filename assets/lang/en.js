@@ -3,7 +3,7 @@ window.SITE_EN = {
   "meta.title": "Hair Transplant in Astana, FUE and DHI - Prestige Healthcare Clinic",
   "meta.desc": "Prestige Healthcare: hair, eyebrow and beard transplant in Astana with FUE and DHI. Surgeon with 10 years in medicine, 250+ procedures, licensed clinic. One-day procedure, free consultation. ENT doctor on site.",
   "alt.beard": "Dense, well-groomed beard after transplant",
-  "alt.brow": "Eyebrow transplant: natural dense brow after the procedure",
+  "alt.brow": "Eyebrow transplant: the doctor implants hairs along the brow line",
   "alt.c1": "Patient's hairline before and after a hair transplant",
   "alt.c2": "Hairline side view: marking before surgery and the result",
   "alt.c3": "Stages after the transplant: before surgery, next day, day 9 and 7 months later",
@@ -232,7 +232,13 @@ window.SITE_EN = {
   "vc.3": "Graft quality check under microscope",
   "vc.4": "Examination at consultation",
   "vc.5": "How a follicle works",
-  "vc.6": "Answers to questions"
+  "vc.6": "Answers to questions",
+"vc.dhi": "DHI implantation",
+"alt.vdhi": "Doctor implants grafts with the DHI method",
+"vc.mark": "Marking the transplant area",
+"alt.vmark": "Marking the hairline and the transplant area",
+"vc.brow": "Eyebrow transplant",
+"alt.vbrow": "Doctor implants hairs along the brow line",
 };
 window.SITE_EN_WA = {
   "results": "Hello! I am writing from the Prestige Healthcare website. I saw your before and after results and would like to book a free hair transplant consultation.",
