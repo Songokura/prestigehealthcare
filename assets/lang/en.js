@@ -238,6 +238,8 @@ window.SITE_EN = {
 "vc.mark": "Marking the transplant area",
 "alt.vmark": "Marking the hairline and the transplant area",
 "vc.brow": "Eyebrow transplant",
+"vc.rec": "Clinic reception",
+"alt.vrec": "Clinic reception in Astana",
 "alt.vbrow": "Doctor implants hairs along the brow line",
 };
 window.SITE_EN_WA = {
