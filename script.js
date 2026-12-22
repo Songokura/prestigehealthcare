@@ -45,16 +45,16 @@
   }, true);
 
   /* ---------- Конверсии Google Ads ---------- */
-  var AW = "AW-18522954056/", CV = { tel: "NohFCKLNwKIdEMiyt4BF", form: "2A1DCNyVuKIdEMiyt4BF", contact: "GEz3CKOkuKIdEMiyt4BF" };
+  var AW = "AW-18647782201/", CV = { tel: "IHdKCJDZgtIdELmm-rtF", form: "vLfrCOnwitIdELmm-rtF", contact: "Mq1lCIntitIdELmm-rtF" };
   var sentCv = {};
   function conv(kind) {
     if (typeof W.gtag !== "function") return;
-    // один раз за сеанс на каждый тип; ценность задаётся в настройках конверсии в кабинете
+    // один раз за сеанс на каждый тип
     var key = "cv-" + kind;
     if (sentCv[kind]) return;
     try { if (W.sessionStorage.getItem(key)) return; W.sessionStorage.setItem(key, "1"); } catch (err) {}
     sentCv[kind] = 1;
-    W.gtag("event", "conversion", { send_to: AW + CV[kind], transport_type: "beacon" });
+    W.gtag("event", "conversion", { send_to: AW + CV[kind], value: 1.0, currency: "USD", transport_type: "beacon" });
   }
   W.addEventListener("click", function (e) {
     var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
